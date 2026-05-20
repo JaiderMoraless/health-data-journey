@@ -19,6 +19,13 @@ have. That experience is the reason I study hard every day.
 I am building this repository to document my learning journey — from 
 Colombia to Houston, one project at a time.
 
+## Current Learning Plan
+- Python basics
+- SQL fundamentals
+- Health data analysis
+- Data visualization
+- Responsible AI in healthcare
+  
 ---
 
 Currently learning: Python · SQL · Pandas · Data Visualization · 
